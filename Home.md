@@ -1,0 +1,1 @@
+The application randomly picks several movies (30 at the moment) and lays out posters for every movie forming a movie poster wall. It is based on the API that is used by kinopoisk.ru/chance.
